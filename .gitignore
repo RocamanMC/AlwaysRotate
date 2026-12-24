@@ -1,0 +1,25 @@
+# Build results
+target/
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs
+*.log
+*.tmp
+run.log
+crash.log
+
+# VS Code / Visual Studio
+.vs/
+.vscode/
+
+# Dist & Packages
+dist/
+
+# Memories & Agent Context
+MEMORIA.md
+.agents/
