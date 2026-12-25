@@ -1,11 +1,7 @@
 <div align="center">
-
   <img src="./app_icon.png" width="110" height="110" alt="AlwaysRotate" />
-
   <h1>AlwaysRotate</h1>
-
   <p><strong>Visor y rotador interactivo de ventanas en tiempo real para Windows, escrito en Rust.</strong></p>
-
   <p>
     <a href="https://github.com/RocamanMC/AlwaysRotate/releases/latest"><img src="https://img.shields.io/github/v/release/RocamanMC/AlwaysRotate?style=flat-square&color=7c3aed&label=Release" alt="Release" /></a>
     <img src="https://img.shields.io/badge/Rust-2021-f97316?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
@@ -14,15 +10,10 @@
     <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-64748b?style=flat-square" alt="MIT" /></a>
     <a href="https://rocaman.vercel.app/"><img src="https://img.shields.io/badge/By-Rocaman-ec4899?style=flat-square" alt="Rocaman" /></a>
   </p>
-
-  <br/>
-
-  <a href="https://github.com/RocamanMC/AlwaysRotate/releases/latest/download/AlwaysRotate.exe">
-    <img src="https://img.shields.io/badge/Descargar%20AlwaysRotate.exe-5%20MB%20Portable-10b981?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar AlwaysRotate.exe" />
-  </a>
-
+  <p>
+    <a href="https://github.com/RocamanMC/AlwaysRotate/releases/latest/download/AlwaysRotate.exe"><img src="https://img.shields.io/badge/Descargar%20AlwaysRotate.exe-5%20MB%20Portable-10b981?style=for-the-badge&logo=windows&logoColor=white" alt="Descargar AlwaysRotate.exe" /></a>
+  </p>
   <p><sub>Un solo ejecutable portable para Windows · Sin instalador, sin .NET y sin dependencias · <a href="https://github.com/RocamanMC/AlwaysRotate/releases">Ver todas las versiones</a></sub></p>
-
 </div>
 
 ---
